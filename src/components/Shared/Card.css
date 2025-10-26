@@ -1,0 +1,25 @@
+.card {
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+  padding: 100px;
+  width: 280px;
+  text-align: center;
+  transition: transform 0.2s;
+  gap: 30px;
+}
+
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-btn {
+  display: inline-block;
+  margin-top: 10px;
+  background: #0078d7;
+  color: white;
+  padding: 10px 100px;
+  text-decoration: none;
+  border-radius: 5px;
+}

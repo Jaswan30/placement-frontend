@@ -1,0 +1,156 @@
+body{
+    background: linear-gradient(135deg, #f8f9fa, #0077ff);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+.form-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 25px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+.dashboard {
+    text-align: center;
+    padding: 2rem;
+    min-height: 100vh;
+    flex-grow: 1;
+    background: transparent;
+    padding-bottom: 4rem;
+}
+.placement-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    width: 260px;
+    transition: transform 0.3s ease;
+}
+
+.placement-card:hover {
+    transform: translateY(-5px);
+}
+
+button {
+    background-color: #0a4b9b;
+    color: white;
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 0.5rem;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #063876;
+}
+.login-page {
+    text-align: center;
+    padding: 2rem;
+}
+
+.login-page input {
+    display: block;
+    margin: 0.5rem auto;
+    padding: 0.5rem;
+    width: 250px;
+}
+
+.card-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    width: 400px;
+    text-align: center;
+}
+
+.apply-form input {
+    width: 100%;
+    padding: 0.6rem;
+    margin: 0.6rem 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.form-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+
+.cancel-btn {
+    background-color: #ccc;
+    color: black;
+}
+
+.cancel-btn:hover {
+    background-color: #999;
+}
+
+.modern-footer {
+    background-color: #0a4b9b;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+    margin-top: 0;
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .card-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .placement-card {
+        width: 90%;
+        max-width: 350px;
+    }
+}
+
+@media (max-width: 500px) {
+    .modal-content {
+        width: 90%;
+        padding: 1rem;
+    }
+}
+.registered-btn {
+    background-color: #28a745; 
+    cursor: default; 
+    opacity: 0.8;
+}
+
+.registered-btn:hover {
+    background-color: #28a745; 
+}
