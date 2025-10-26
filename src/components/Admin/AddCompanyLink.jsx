@@ -3,11 +3,12 @@ import axios from "axios";
 
 
 const AddCompanyLink = () => {
+  const backend = process.env.REACT_APP_BACKEND;
   const [company, setCompany] = useState({ name: "", link: "" });
   const [list, setList] = useState([]);
 
   const fetchCompanies = async () => {
-    const res = await axios.get("http://localhost:5000/api/admin/companies");
+    const res = await axios.get(`${backend}/api/admin/companies`);
     setList(res.data);
   };
 
@@ -17,7 +18,7 @@ const AddCompanyLink = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    await axios.post("http://localhost:5000/api/admin/add-company", company);
+    await axios.post(`${backend}/api/admin/add-company`, company);
     setCompany({ name: "", link: "" });
     fetchCompanies();
   };

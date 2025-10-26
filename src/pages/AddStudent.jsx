@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 
-const API_URL = process.env.REACT_APP_API_URL;
+const API_URL = process.env.REACT_APP_BACKEND;
 
 const AddStudent = () => {
   const [student, setStudent] = useState({ name: "", age: "", course: "" });

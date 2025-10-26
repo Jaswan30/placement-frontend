@@ -4,9 +4,10 @@ import axios from "axios";
 
 const ManageStudents = () => {
   const [students, setStudents] = useState([]);
+  const backend = process.env.REACT_APP_BACKEND;
 
   const fetchStudents = async () => {
-    const res = await axios.get("http://localhost:5000/api/student/all");
+    const res = await axios.get(`${backend}/api/student/all`);
     setStudents(res.data);
   };
 
